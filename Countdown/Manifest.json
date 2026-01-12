@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "Countdown!",
+    "version": "1.0.0",
+    "description:": "Enter destination date. Watch it get closer!",
+    "icons": {
+        "128": "",
+        "48": "",
+        "16": ""
+    },
+    "action": {
+        "default_icon": {
+            "128": "",
+            "48": "",
+            "16": ""
+        },
+        "default_popup": ""
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [ 
+        {
+            "matches": ["<all_urls>"],
+            "js": ["display.js"],
+            "css": ["display.css"]
+        }
+    ],
+    "permissions": ["storage", "runtime"]
+}
